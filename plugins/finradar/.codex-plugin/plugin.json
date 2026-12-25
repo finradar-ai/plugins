@@ -1,18 +1,22 @@
 {
   "name": "finradar",
-  "version": "0.1.6",
-  "description": "Research SEC filings, institutional holdings, insider transactions, beneficial ownership and company financials with FinRadar.",
+  "version": "0.1.8",
+  "description": "Stock research from SEC filings: company financials, hedge fund and institutional holdings (13F), insider trades, activist and other 5% stakes (13D and 13G), and the filings themselves.",
   "author": {
     "name": "FinRadar",
     "url": "https://api.finradar.ai",
     "email": "support@finradar.ai"
   },
   "homepage": "https://api.finradar.ai",
+  "license": "Apache-2.0",
   "keywords": [
     "finance",
+    "stocks",
     "SEC",
     "13F",
+    "hedge-funds",
     "institutional-holdings",
+    "insider-trading",
     "insider-transactions"
   ],
   "skills": "./skills/",
