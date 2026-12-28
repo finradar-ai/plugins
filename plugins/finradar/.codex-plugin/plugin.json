@@ -1,6 +1,6 @@
 {
   "name": "finradar",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "description": "Stock research from SEC filings: company financials, hedge fund and institutional holdings (13F), insider trades, activist and other 5% stakes (13D and 13G), and the filings themselves.",
   "author": {
     "name": "FinRadar",
